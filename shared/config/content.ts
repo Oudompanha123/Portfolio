@@ -161,7 +161,7 @@ export const content: Record<Locale, Content> = {
         },
         {
           title: "Java & Spring Boot",
-          items: ["Java", "Spring Boot", "Spring MVC", "Spring Data JPA", "Hibernate"],
+          items: ["Java", "Spring Boot", "Spring MVC", "Spring Data JPA", "Hibernate", "Maven", "Gradle"],
         },
         {
           title: "Security",
@@ -394,7 +394,7 @@ export const content: Record<Locale, Content> = {
         },
         {
           title: "Java & Spring Boot",
-          items: ["Java", "Spring Boot", "Spring MVC", "Spring Data JPA", "Hibernate"],
+          items: ["Java", "Spring Boot", "Spring MVC", "Spring Data JPA", "Hibernate", "Maven", "Gradle"],
         },
         {
           title: "សុវត្ថិភាព",
