@@ -165,7 +165,7 @@ export const content: Record<Locale, Content> = {
         },
         {
           title: "Security",
-          items: ["Spring Security", "JWT", "OAuth2", "SSO", "RBAC"],
+          items: ["Spring Security", "JWT", "OAuth2", "SSO", "RBAC", "API Key"],
         },
         {
           title: "Relational Databases",
@@ -398,7 +398,7 @@ export const content: Record<Locale, Content> = {
         },
         {
           title: "សុវត្ថិភាព",
-          items: ["Spring Security", "JWT", "OAuth2", "SSO", "RBAC"],
+          items: ["Spring Security", "JWT", "OAuth2", "SSO", "RBAC", "API Key"],
         },
         {
           title: "មូលដ្ឋានទិន្នន័យ Relational",
