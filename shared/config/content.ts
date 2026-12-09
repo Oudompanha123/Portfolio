@@ -248,6 +248,17 @@ export const content: Record<Locale, Content> = {
           websiteUrl: "https://coc-doc-plaform-ui.vercel.app",
           githubUrl: null,
         },
+        {
+          title: "EventMaster",
+          slug: "eventmaster",
+          image: "/image/eventmaster-preview.png",
+          description:
+            "A team project built during training at Korea Software HRD Center — a full-stack event management platform. Organizers create events with dynamic registration forms and manage attendees, agendas and materials; attendees browse events and register with OTP email verification. Next.js frontend (Feature-Sliced Design) backed by a Spring Boot API, with a Jenkins + SonarQube pipeline deploying to Docker Swarm.",
+          stack: ["Next.js", "Spring Boot", "PostgreSQL", "TypeScript", "Tailwind CSS"],
+          demoUrl: "https://event-master-web-rouge.vercel.app",
+          websiteUrl: "https://event-master-web-rouge.vercel.app",
+          githubUrl: "https://github.com/Oudompanha123/Event_Master_Web",
+        },
       ],
     },
     spotlight: {
@@ -469,6 +480,17 @@ export const content: Record<Locale, Content> = {
           demoUrl: "https://coc-doc-plaform-ui.vercel.app/login",
           websiteUrl: "https://coc-doc-plaform-ui.vercel.app",
           githubUrl: null,
+        },
+        {
+          title: "EventMaster",
+          slug: "eventmaster",
+          image: "/image/eventmaster-preview.png",
+          description:
+            "គម្រោងជាក្រុមនៅអំឡុងការបណ្តុះបណ្តាលនៅ Korea Software HRD Center — វេទិកាគ្រប់គ្រងព្រឹត្តិការណ៍ Full Stack។ អ្នករៀបចំអាចបង្កើតព្រឹត្តិការណ៍ជាមួយទម្រង់ចុះឈ្មោះដែលបត់បែនបាន ព្រមទាំងគ្រប់គ្រងអ្នកចូលរួម កាលវិភាគ និងឯកសារ ចំណែកអ្នកចូលរួមអាចរកមើល និងចុះឈ្មោះដោយផ្ទៀងផ្ទាត់តាម OTP អ៊ីមែល។ Frontend សាងសង់ដោយ Next.js (Feature-Sliced Design) ភ្ជាប់ជាមួយ Spring Boot API ហើយដាក់ឱ្យដំណើរការតាម Jenkins + SonarQube ទៅ Docker Swarm។",
+          stack: ["Next.js", "Spring Boot", "PostgreSQL", "TypeScript", "Tailwind CSS"],
+          demoUrl: "https://event-master-web-rouge.vercel.app",
+          websiteUrl: "https://event-master-web-rouge.vercel.app",
+          githubUrl: "https://github.com/Oudompanha123/Event_Master_Web",
         },
       ],
     },
