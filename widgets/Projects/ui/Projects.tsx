@@ -27,7 +27,11 @@ export default function Projects() {
       <div className="mx-auto mt-10 grid max-w-[1200px] gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {projects.map((project, index) => (
           <Reveal key={project.title} delay={index * 80}>
-            <ProjectCard project={project} viewDetailsLabel={t.projects.viewDetails} />
+            <ProjectCard
+              project={project}
+              demoLabel={t.projects.demoLabel}
+              githubLabel={t.projects.githubLabel}
+            />
           </Reveal>
         ))}
       </div>

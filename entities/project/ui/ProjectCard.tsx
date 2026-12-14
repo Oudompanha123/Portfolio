@@ -1,39 +1,40 @@
-"use client";
-
 import Link from "next/link";
 import type { ProjectItem } from "@/entities/project/model/types";
+import { ExternalLinkIcon, GitHubIcon } from "@/shared/ui/icons";
 
 type ProjectCardProps = {
   project: ProjectItem;
-  viewDetailsLabel: string;
+  demoLabel: string;
+  githubLabel: string;
 };
 
-export default function ProjectCard({ project, viewDetailsLabel }: Readonly<ProjectCardProps>) {
+export default function ProjectCard({
+  project,
+  demoLabel,
+  githubLabel,
+}: Readonly<ProjectCardProps>) {
   return (
-    <Link
-      href={`/projects/${project.slug}`}
-      className="group flex h-full flex-col rounded-xl border border-border bg-surface transition-shadow duration-200 hover:shadow-lg"
-    >
-      <div className="h-[220px] overflow-hidden rounded-t-xl border-b border-border bg-bg">
+    <div className="group flex h-full flex-col overflow-hidden rounded-xl border border-border bg-surface transition-shadow duration-200 hover:shadow-lg">
+      <Link
+        href={`/projects/${project.slug}`}
+        className="relative block h-[200px] shrink-0 overflow-hidden bg-bg"
+      >
         {project.image && (
           // eslint-disable-next-line @next/next/no-img-element
           <img
             src={project.image}
             alt={project.title}
-            className="h-full w-full object-cover object-top"
+            className="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
           />
         )}
-      </div>
+        <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/10 to-transparent" />
+        <h3 className="absolute inset-x-0 bottom-0 p-5 text-lg font-semibold tracking-tight text-white">
+          {project.title}
+        </h3>
+      </Link>
 
-      <div className="flex flex-1 flex-col gap-3.5 p-6">
-        <div className="flex items-center gap-2">
-          <h3 className="min-w-0 flex-1 truncate text-lg font-semibold tracking-tight text-ink">
-            {project.title}
-          </h3>
-          <span className="shrink-0 text-sm font-medium text-blue-600 dark:text-blue-400">
-            {viewDetailsLabel}
-          </span>
-        </div>
+      <div className="flex flex-1 flex-col gap-4 p-6">
+        <p className="line-clamp-3 text-sm leading-relaxed text-muted">{project.description}</p>
 
         <div className="flex flex-wrap gap-1.5">
           {project.stack.slice(0, 3).map((item) => (
@@ -45,7 +46,32 @@ export default function ProjectCard({ project, viewDetailsLabel }: Readonly<Proj
             </span>
           ))}
         </div>
+
+        <div className="mt-auto flex flex-wrap gap-2 pt-1">
+          {project.demoUrl && (
+            <a
+              href={project.demoUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-lg bg-accent px-3.5 py-2 text-xs font-medium text-white transition-colors duration-200 hover:bg-accent/90 [&>svg]:h-3.5 [&>svg]:w-3.5"
+            >
+              <ExternalLinkIcon />
+              {demoLabel}
+            </a>
+          )}
+          {project.githubUrl && (
+            <a
+              href={project.githubUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-border px-3.5 py-2 text-xs font-medium text-ink transition-colors duration-200 hover:border-accent [&>svg]:h-3.5 [&>svg]:w-3.5"
+            >
+              <GitHubIcon />
+              {githubLabel}
+            </a>
+          )}
+        </div>
       </div>
-    </Link>
+    </div>
   );
 }
