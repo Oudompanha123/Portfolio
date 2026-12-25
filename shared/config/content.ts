@@ -48,6 +48,9 @@ export type Content = {
     websiteLabel: string;
     viewDetails: string;
     backToProjects: string;
+    demoAccountLabel: string;
+    usernameLabel: string;
+    passwordLabel: string;
     items: {
       /** URL slug for the project's detail page (/projects/[slug]). Same across locales. */
       slug: string;
@@ -62,6 +65,8 @@ export type Content = {
       githubUrl?: string | null;
       /** Shows an extra "Website" link with a globe icon when set. */
       websiteUrl?: string;
+      /** Public demo login shown on the project's detail page, when set. */
+      demoAccount?: { username: string; password: string };
     }[];
   };
   spotlight: {
@@ -203,6 +208,9 @@ export const content: Record<Locale, Content> = {
       websiteLabel: "Website",
       viewDetails: "View details",
       backToProjects: "Back to projects",
+      demoAccountLabel: "Demo account",
+      usernameLabel: "User ID",
+      passwordLabel: "Password",
       items: [
         {
           title: "WeInvoice",
@@ -211,9 +219,9 @@ export const content: Record<Locale, Content> = {
           description:
             "A side project at KOSIGN — a seamless e-invoicing API that connects an existing ERP system directly to Cambodia's GDT for fast, compliant tax reporting. Built for scalability and security: real-time automated validation, guaranteed GDT compliance, and instant tax submission in place of manual, error-prone processes.",
           stack: ["Next.js", "Spring Boot", "PostgreSQL", "TypeScript", "Tailwind CSS"],
-          demoUrl: "https://dev.we-invoice.com",
-          websiteUrl: "https://dev.we-invoice.com",
-          githubUrl: null,
+          demoUrl: "https://weinvoiceweb.vercel.app",
+          websiteUrl: "https://weinvoiceweb.vercel.app",
+          githubUrl: "https://github.com/Oudompanha123/We_Invoice_Web",
         },
         {
           title: "WeBill365",
@@ -233,9 +241,10 @@ export const content: Record<Locale, Content> = {
           description:
             "A side project at KOSIGN — PPCBank Merchant, a secure merchant portal built for PPCBank's business banking clients to log in and manage their accounts.",
           stack: ["Next.js", "Spring Boot", "PostgreSQL", "TypeScript", "Tailwind CSS"],
-          demoUrl: "https://cafe-merchant.kosign.dev",
-          websiteUrl: "https://cafe-merchant.kosign.dev",
-          githubUrl: null,
+          demoUrl: "https://cafemerchantweb.vercel.app",
+          websiteUrl: "https://cafemerchantweb.vercel.app",
+          demoAccount: { username: "demo", password: "Demo@1234" },
+          githubUrl: "https://github.com/Oudompanha123/Cafe_Merchant_Web",
         },
         {
           title: "Coc Docs Platform (CDP)",
@@ -246,7 +255,7 @@ export const content: Record<Locale, Content> = {
           stack: ["Next.js", "Spring Boot", "PostgreSQL", "TypeScript", "Tailwind CSS"],
           demoUrl: "https://coc-doc-plaform-ui.vercel.app/login",
           websiteUrl: "https://coc-doc-plaform-ui.vercel.app",
-          githubUrl: null,
+          githubUrl: "https://github.com/Oudompanha123/Coc_Doc_Plaform_UI",
         },
         {
           title: "EventMaster",
@@ -436,6 +445,9 @@ export const content: Record<Locale, Content> = {
       websiteLabel: "វេបសាយ",
       viewDetails: "មើលលម្អិត",
       backToProjects: "ត្រឡប់ទៅគម្រោង",
+      demoAccountLabel: "គណនីសាកល្បង",
+      usernameLabel: "លេខសម្គាល់អ្នកប្រើ",
+      passwordLabel: "ពាក្យសម្ងាត់",
       items: [
         {
           title: "WeInvoice",
@@ -444,9 +456,9 @@ export const content: Record<Locale, Content> = {
           description:
             "គម្រោងនៅ KOSIGN — API ចេញវិក្កយបត្រអេឡិចត្រូនិកដ៏ងាយស្រួល ដែលភ្ជាប់ប្រព័ន្ធ ERP ដែលមានស្រាប់ដោយផ្ទាល់ទៅកាន់ GDT កម្ពុជា សម្រាប់ការរាយការណ៍ពន្ធដ៏លឿន និងត្រឹមត្រូវតាមច្បាប់។ សាងសង់សម្រាប់ការពង្រីក និងសុវត្ថិភាព៖ ការផ្ទៀងផ្ទាត់ដោយស្វ័យប្រវត្តិភ្លាមៗ ការធានាគោរពច្បាប់ GDT ១០០% និងការដាក់ស្នើពន្ធភ្លាមៗជំនួសដំណើរការដោយដៃដែលងាយមានកំហុស។",
           stack: ["Next.js", "Spring Boot", "PostgreSQL", "TypeScript", "Tailwind CSS"],
-          demoUrl: "https://dev.we-invoice.com",
-          websiteUrl: "https://dev.we-invoice.com",
-          githubUrl: null,
+          demoUrl: "https://weinvoiceweb.vercel.app",
+          websiteUrl: "https://weinvoiceweb.vercel.app",
+          githubUrl: "https://github.com/Oudompanha123/We_Invoice_Web",
         },
         {
           title: "WeBill365",
@@ -466,9 +478,10 @@ export const content: Record<Locale, Content> = {
           description:
             "គម្រោងនៅ KOSIGN — PPCBank Merchant វេទិកាសម្រាប់អតិថិជនអាជីវកម្មរបស់ PPCBank ចូលប្រើប្រាស់ និងគ្រប់គ្រងគណនីរបស់ពួកគេដោយសុវត្ថិភាព។",
           stack: ["Next.js", "Spring Boot", "PostgreSQL", "TypeScript", "Tailwind CSS"],
-          demoUrl: "https://cafe-merchant.kosign.dev",
-          websiteUrl: "https://cafe-merchant.kosign.dev",
-          githubUrl: null,
+          demoUrl: "https://cafemerchantweb.vercel.app",
+          websiteUrl: "https://cafemerchantweb.vercel.app",
+          demoAccount: { username: "demo", password: "Demo@1234" },
+          githubUrl: "https://github.com/Oudompanha123/Cafe_Merchant_Web",
         },
         {
           title: "Coc Docs Platform (CDP)",
@@ -479,7 +492,7 @@ export const content: Record<Locale, Content> = {
           stack: ["Next.js", "Spring Boot", "PostgreSQL", "TypeScript", "Tailwind CSS"],
           demoUrl: "https://coc-doc-plaform-ui.vercel.app/login",
           websiteUrl: "https://coc-doc-plaform-ui.vercel.app",
-          githubUrl: null,
+          githubUrl: "https://github.com/Oudompanha123/Coc_Doc_Plaform_UI",
         },
         {
           title: "EventMaster",

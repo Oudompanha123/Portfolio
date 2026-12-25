@@ -88,6 +88,18 @@ export default function ProjectDetailPage({ slug }: { slug: string }) {
           </a>
         )}
       </div>
+
+      {project.demoAccount && (
+        <div className="mt-6 max-w-sm rounded-2xl border border-border bg-surface p-5">
+          <p className="text-sm font-semibold text-ink">{t.projects.demoAccountLabel}</p>
+          <dl className="mt-3 grid grid-cols-[auto_1fr] gap-x-6 gap-y-2 text-sm">
+            <dt className="text-muted">{t.projects.usernameLabel}</dt>
+            <dd className="font-mono text-ink">{project.demoAccount.username}</dd>
+            <dt className="text-muted">{t.projects.passwordLabel}</dt>
+            <dd className="font-mono text-ink">{project.demoAccount.password}</dd>
+          </dl>
+        </div>
+      )}
     </section>
   );
 }
