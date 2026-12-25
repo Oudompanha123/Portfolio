@@ -29,3 +29,7 @@ next-env.d.ts
 
 # sonarqube
 .scannerwork/
+
+# jvm crash logs
+hs_err_pid*.log
+replay_pid*.log
