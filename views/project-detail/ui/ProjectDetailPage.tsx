@@ -53,26 +53,6 @@ export default function ProjectDetailPage({ slug }: { slug: string }) {
         ))}
       </div>
 
-      {project.demoCredentials && (
-        <div className="mt-8 max-w-sm rounded-xl border border-border bg-bg p-5">
-          <p className="text-sm font-semibold text-ink">{t.projects.tryItYourself}</p>
-          <dl className="mt-3 space-y-2 text-sm">
-            <div className="flex items-center justify-between gap-4">
-              <dt className="text-muted">{t.projects.usernameLabel}</dt>
-              <dd className="rounded-md bg-surface px-2 py-1 font-mono text-ink">
-                {project.demoCredentials.username}
-              </dd>
-            </div>
-            <div className="flex items-center justify-between gap-4">
-              <dt className="text-muted">{t.projects.passwordLabel}</dt>
-              <dd className="rounded-md bg-surface px-2 py-1 font-mono text-ink">
-                {project.demoCredentials.password}
-              </dd>
-            </div>
-          </dl>
-        </div>
-      )}
-
       <div className="mt-8 flex flex-wrap items-center gap-5 border-t border-border pt-6 text-sm font-medium text-muted">
         {githubHref && (
           <a
@@ -108,6 +88,18 @@ export default function ProjectDetailPage({ slug }: { slug: string }) {
           </a>
         )}
       </div>
+
+      {project.demoAccount && (
+        <div className="mt-6 max-w-sm rounded-2xl border border-border bg-surface p-5">
+          <p className="text-sm font-semibold text-ink">{t.projects.demoAccountLabel}</p>
+          <dl className="mt-3 grid grid-cols-[auto_1fr] gap-x-6 gap-y-2 text-sm">
+            <dt className="text-muted">{t.projects.usernameLabel}</dt>
+            <dd className="font-mono text-ink">{project.demoAccount.username}</dd>
+            <dt className="text-muted">{t.projects.passwordLabel}</dt>
+            <dd className="font-mono text-ink">{project.demoAccount.password}</dd>
+          </dl>
+        </div>
+      )}
     </section>
   );
 }
