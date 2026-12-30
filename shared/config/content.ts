@@ -48,6 +48,9 @@ export type Content = {
     websiteLabel: string;
     viewDetails: string;
     backToProjects: string;
+    tryItYourself: string;
+    usernameLabel: string;
+    passwordLabel: string;
     items: {
       /** URL slug for the project's detail page (/projects/[slug]). Same across locales. */
       slug: string;
@@ -62,6 +65,8 @@ export type Content = {
       githubUrl?: string | null;
       /** Shows an extra "Website" link with a globe icon when set. */
       websiteUrl?: string;
+      /** Shows a "Try it yourself" credentials box on the detail page when set. */
+      demoCredentials?: { username: string; password: string };
     }[];
   };
   spotlight: {
@@ -203,6 +208,9 @@ export const content: Record<Locale, Content> = {
       websiteLabel: "Website",
       viewDetails: "View details",
       backToProjects: "Back to projects",
+      tryItYourself: "Try it yourself — demo login",
+      usernameLabel: "Username",
+      passwordLabel: "Password",
       items: [
         {
           title: "WeInvoice",
@@ -214,6 +222,7 @@ export const content: Record<Locale, Content> = {
           demoUrl: "https://dev.we-invoice.com",
           websiteUrl: "https://dev.we-invoice.com",
           githubUrl: null,
+          demoCredentials: { username: "admin", password: "Admin@2026!" },
         },
         {
           title: "WeBill365",
@@ -436,6 +445,9 @@ export const content: Record<Locale, Content> = {
       websiteLabel: "វេបសាយ",
       viewDetails: "មើលលម្អិត",
       backToProjects: "ត្រឡប់ទៅគម្រោង",
+      tryItYourself: "សាកល្បងដោយខ្លួនឯង — ព័ត៌មានចូលគណនីសាកល្បង",
+      usernameLabel: "ឈ្មោះអ្នកប្រើប្រាស់",
+      passwordLabel: "ពាក្យសម្ងាត់",
       items: [
         {
           title: "WeInvoice",
@@ -447,6 +459,7 @@ export const content: Record<Locale, Content> = {
           demoUrl: "https://dev.we-invoice.com",
           websiteUrl: "https://dev.we-invoice.com",
           githubUrl: null,
+          demoCredentials: { username: "admin", password: "Admin@2026!" },
         },
         {
           title: "WeBill365",
